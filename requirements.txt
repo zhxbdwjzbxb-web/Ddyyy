@@ -1,0 +1,8 @@
+requests
+cloudscraper
+telebot
+pyTelegramBotAPI
+beautifulsoup4
+phonenumbers
+pycountry
+cryptography
